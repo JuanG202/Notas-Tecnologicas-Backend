@@ -71,5 +71,13 @@ router.delete("/:id", auth, async (req, res) => {
   }
 });
 
+// PATCH cambiar estado
+router.patch("/:id/toggle", async (req, res) => {
+  const tarea = await Tarea.findById(req.params.id);
+  tarea.completada = !tarea.completada;
+  tarea.fechaActualizacion = new Date();
+  await tarea.save();
+  res.json(tarea);
+});
 
 module.exports = router;
