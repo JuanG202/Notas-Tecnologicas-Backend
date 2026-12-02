@@ -1,4 +1,4 @@
-const jwt = require("jsonwebtoken");
+/*const jwt = require("jsonwebtoken");
 
 module.exports = (req, res, next) => {
   const authHeader = req.headers.authorization;
@@ -16,4 +16,11 @@ module.exports = (req, res, next) => {
   } catch (error) {
     res.status(401).json({ mensaje: "Token inválido" });
   }
-};
+};*/
+
+
+
+
+/*module.exports = (req, res, next) => {
+  next();
+};*/

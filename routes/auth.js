@@ -1,14 +1,14 @@
-const express = require("express");
+/*const express = require("express");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const Usuario = require("../models/Usuario");
 
-const router = express.Router();
+const router = express.Router();*/
 
 /* =======================
    REGISTER
 ======================= */
-router.post("/register", async (req, res) => {
+/*router.post("/register", async (req, res) => {
   const { nombre, email, password } = req.body;
 
   try {
@@ -37,7 +37,7 @@ router.post("/register", async (req, res) => {
 /* =======================
    LOGIN
 ======================= */
-router.post("/login", async (req, res) => {
+/*router.post("/login", async (req, res) => {
   const { email, password } = req.body;
 
   try {
@@ -72,3 +72,4 @@ router.post("/login", async (req, res) => {
 });
 
 module.exports = router;
+*/

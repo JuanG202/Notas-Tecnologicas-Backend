@@ -1,4 +1,4 @@
-const mongoose = require("mongoose");
+/*const mongoose = require("mongoose");
 
 const UsuarioSchema = new mongoose.Schema({
   nombre: { type: String, required: true },
@@ -8,4 +8,4 @@ const UsuarioSchema = new mongoose.Schema({
   fechaCreacion: { type: Date, default: Date.now }
 });
 
-module.exports = mongoose.model("Usuario", UsuarioSchema);
+module.exports = mongoose.model("Usuario", UsuarioSchema);*/

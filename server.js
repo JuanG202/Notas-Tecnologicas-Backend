@@ -3,7 +3,7 @@ const cors = require("cors");
 const mongoose = require("mongoose");
 require("dotenv").config();
 const rutasTareas = require("./routes/tareas");
-const rutasAuth = require("./routes/auth");
+
 
 
 
@@ -20,7 +20,7 @@ app.get("/", (req, res) => {
 });
 
 app.use("/tareas", rutasTareas); 
-app.use("/auth", rutasAuth);
+
 
 // Conexión MongoDB Atlas
 mongoose.connect(process.env.MONGO_URI)

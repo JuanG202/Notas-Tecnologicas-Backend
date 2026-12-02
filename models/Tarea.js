@@ -5,10 +5,6 @@ const TareaSchema = new mongoose.Schema({
   descripcion: String,
    tecnico: { type: String, default: "" },
   completada: { type: Boolean, default: false },
-  usuario: {
-    type: mongoose.Schema.Types.ObjectId,
-    ref: "Usuario"
-  },
   fechaCreacion: { type: Date, default: Date.now },
   fechaActualizacion: { type: Date }
 });
